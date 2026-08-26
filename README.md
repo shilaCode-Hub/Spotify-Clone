@@ -45,8 +45,3 @@ Font Awesome – Icons
 <img width="1902" height="865" alt="Screenshot (102)" src="https://github.com/user-attachments/assets/3928b315-b725-4914-81ea-32de263aebb2" />
 
 <img width="1890" height="849" alt="Screenshot (103)" src="https://github.com/user-attachments/assets/5875223e-9ba4-403a-8a0f-350533fd0d59" />
-
-🔹 Note
-
-Audio files are not included in this repository due to file size limitations.
-To test the player locally, add your own audio files inside the `musics` folder.
